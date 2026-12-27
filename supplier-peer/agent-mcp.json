@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "meridian_materials",
+  "front_man": "supplier_materials_agent",
+  "available": false,
+  "reason": "Static Open Agentic Web bundle."
+}

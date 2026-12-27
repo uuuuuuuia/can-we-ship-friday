@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apex Precision Plant — Open Agentic Factory Peer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <span class="badge">Open Agentic Web Peer · Factory Capacity</span>
+    <h1>Apex Precision Plant #2</h1>
+    <p>Independent manufacturing peer exposing real-time line utilization, overtime surcharges, and split-batch schedules via Open Agentic Web MVP Profile 0.3.</p>
+  </header>
+  <main class="container">
+    <section>
+      <h2>Active Production Lines (Synthetic Demo Data)</h2>
+      <div id="lines-grid" class="grid"></div>
+    </section>
+    <section class="panel">
+      <h2>Manual Rush Capacity Check</h2>
+      <form id="check-form" class="inline-form">
+        <label>SKU <input name="sku" value="IND-CTRL-900" /></label>
+        <label>Quantity <input name="quantity" type="number" value="1250" min="1" max="10000" /></label>
+        <button type="submit">Check Capacity</button>
+      </form>
+      <pre id="capacity-preview" class="codebox"></pre>
+    </section>
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Apex Precision Plant</h2>
+      <p>Query weekly capacity, rush overtime costs, and split-batch schedules directly or from partner S&amp;OP sites.</p>
+      <p id="assistant-status" role="status">Connecting assistant…</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meridian Materials Supply — Open Agentic Supplier Peer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <span class="badge">Open Agentic Web Peer · Raw Materials</span>
+    <h1>Meridian Materials Supply</h1>
+    <p>Independent raw material peer exposing inventory, lead times, qualified alternate alloys, and live port-delay alerts via Open Agentic Web MVP Profile 0.3.</p>
+  </header>
+  <main class="container">
+    <section class="panel">
+      <h2>Live Supply Status (Synthetic Demo Data)</h2>
+      <div class="row">
+        <span id="delay-status" class="alert-pill ok">NORMAL</span>
+        <button id="toggle-delay-btn" type="button">Toggle +2-Day Port Delay</button>
+      </div>
+      <pre id="material-preview" class="codebox"></pre>
+    </section>
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Meridian Materials Supply</h2>
+      <p>Check inventory, lead times, delay impact, and qualified alternate alloys.</p>
+      <p id="assistant-status" role="status">Connecting assistant…</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

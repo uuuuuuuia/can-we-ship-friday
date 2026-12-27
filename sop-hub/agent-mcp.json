@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "ship_friday_sop",
+  "front_man": "sop_coordinator_agent",
+  "available": false,
+  "reason": "Static Open Agentic Web bundle."
+}

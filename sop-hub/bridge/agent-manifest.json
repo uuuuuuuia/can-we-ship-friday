@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "ship_friday_sop"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

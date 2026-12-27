@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "apex_factory_ops",
+      "front_man": "factory_capacity_agent",
+      "aliases": [
+        "apex_factory_ops",
+        "factory_capacity_agent"
+      ],
+      "url": "apex_factory_ops"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

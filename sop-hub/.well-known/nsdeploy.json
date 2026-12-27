@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "ship_friday_sop",
+      "front_man": "sop_coordinator_agent",
+      "aliases": [
+        "ship_friday_sop",
+        "sop_coordinator_agent"
+      ],
+      "url": "ship_friday_sop"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

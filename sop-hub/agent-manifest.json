@@ -1,0 +1,86 @@
+{
+  "brand": "Can We Ship Friday? S&OP Hub",
+  "networks": [
+    {
+      "name": "ship_friday_sop",
+      "front_man": "sop_coordinator_agent",
+      "hocon": "./ship_friday_sop.network.json",
+      "description": "4-site cross-enterprise S&OP Commit-to-Promise & cross-border risk coordinator for SMB manufacturing rush orders with local-only sly_data privacy.",
+      "tags": [
+        "agentified-website",
+        "manufacturing",
+        "sop-decision",
+        "cross-border-trade",
+        "privacy"
+      ],
+      "sample_queries": [
+        "Can we ship 1,250 units of IND-CTRL-900 to the EU by Friday without breaking our 18% gross margin floor?",
+        "Check Apex Precision Plant capacity, Meridian Materials stock, and SwiftRoute EU freight cutoffs.",
+        "What happens if Meridian Materials has a +2-day port delay AND EU customs triggers an HS 8537.10 hold?",
+        "Commit the recommended split-batch hybrid plan after my confirmation."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://apex-factory.example",
+    "https://meridian-materials.example",
+    "https://swiftroute-logistics.example"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only allowlisted factory, supplier, and freight/customs peers after visitor consent; internal cost, margin floor, and client identity stay local."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "ship_friday_sop",
+    "front_man": "sop_coordinator_agent",
+    "available": false,
+    "reason": "Static Open Agentic Web bundle."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "ship_friday_sop",
+        "front_man": "sop_coordinator_agent",
+        "aliases": [
+          "ship_friday_sop",
+          "sop_coordinator_agent"
+        ],
+        "url": "ship_friday_sop"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_sop_state",
+      "evaluate_delivery_options",
+      "simulate_disruption",
+      "commit_delivery_plan"
+    ]
+  }
+}

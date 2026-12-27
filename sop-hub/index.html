@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Can We Ship Friday? — 4-Site Cross-Enterprise S&amp;OP Hub</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./runtime/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="eyebrow">Open Agentic Web MVP Profile 0.3 &middot; Apache-2.0 Open-Source S&amp;OP Network</div>
+        <h1>Can We Ship Friday?</h1>
+        <p class="subtitle">Concurrent multi-enterprise commit-to-promise &amp; cross-border risk hub for SMB manufacturers &mdash; zero central data lake, local-only <code>sly_data</code> privacy, open BYOK agent interface.</p>
+      </div>
+      <div class="badge-stack">
+        <span class="badge badge-ok">4-Site Federated Topology</span>
+        <span class="badge badge-lock">sly_data Local-Only</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 4-Site Federated Topology Bar -->
+    <section class="topo-bar" aria-label="4-Site Federated Network Status">
+      <div id="topo-factory" class="topo-node node-idle">
+        <span class="topo-title">1. Apex Precision Plant</span>
+        <span class="topo-sub">Capacity &amp; Overtime</span>
+        <span class="topo-state">Standby</span>
+      </div>
+      <div class="topo-arrow">&rarr;</div>
+      <div id="topo-supplier" class="topo-node node-idle">
+        <span class="topo-title">2. Meridian Materials</span>
+        <span class="topo-sub">Stock &amp; Alt Alloy</span>
+        <span class="topo-state">Standby</span>
+      </div>
+      <div class="topo-arrow">&rarr;</div>
+      <div id="topo-logistics" class="topo-node node-idle">
+        <span class="topo-title">3. SwiftRoute Customs</span>
+        <span class="topo-sub">Cutoff &amp; EU HS 8537.10</span>
+        <span class="topo-state">Standby</span>
+      </div>
+      <div class="topo-arrow">&rarr;</div>
+      <div id="topo-finance" class="topo-node node-idle">
+        <span class="topo-title">4. Local CFO Vault</span>
+        <span class="topo-sub">Cost &amp; Margin Floor</span>
+        <span class="topo-state">Local Only</span>
+      </div>
+    </section>
+
+    <!-- Executive Order + Local Private Vault -->
+    <section class="grid-2">
+      <article class="card">
+        <div class="card-header">
+          <h2>Incoming Export Rush Order</h2>
+          <span class="tag">Order #RUSH-2026-1218 &middot; HS 8537.10</span>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi">
+            <span class="kpi-label">Order Value</span>
+            <span class="kpi-value">$100,000</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label">Volume &amp; SKU</span>
+            <span class="kpi-value">1,250 &times; IND-CTRL-900</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label">Requested Ship Date</span>
+            <span class="kpi-value accent-amber">Friday, Dec 18</span>
+          </div>
+        </div>
+        <div class="action-bar">
+          <button id="btn-run-walkthrough" class="btn btn-primary" type="button">
+            Run 4-Site "Can We Ship Friday?" Decision
+          </button>
+        </div>
+        <div class="whatif-bar">
+          <span class="whatif-label">Live What-If Stress Tests:</span>
+          <button id="btn-toggle-delay" class="btn btn-secondary" type="button">
+            +2-Day Supplier Port Delay
+          </button>
+          <button id="btn-toggle-customs" class="btn btn-secondary" type="button">
+            EU Customs / Tariff Hold
+          </button>
+        </div>
+      </article>
+
+      <article class="card vault-card">
+        <div class="card-header">
+          <h2>Local-Only Private Vault (<code>sly_data</code>)</h2>
+          <span class="tag tag-lock">Never Leaves Browser</span>
+        </div>
+        <p class="vault-note">Adjusting your local CFO margin floor recalculates policy verdicts instantaneously in browser memory &mdash; zero external calls, zero leaks:</p>
+        <ul class="vault-list">
+          <li><span>Strategic Client</span><strong>Nordic MedTech GmbH (EU Tier-1)</strong></li>
+          <li><span>Internal Unit Base Cost</span><strong>$62.00 / unit</strong></li>
+          <li class="slider-row">
+            <div>
+              <span>CFO Gross Margin Floor</span>
+              <strong id="margin-floor-value" style="margin-left: 8px; color: #93c5fd;">18.0% Minimum</strong>
+            </div>
+            <input id="margin-floor-slider" type="range" min="12" max="24" step="0.5" value="18.0" aria-label="CFO Gross Margin Floor" />
+          </li>
+          <li><span>Approval Policy</span><strong>Human Sign-off Required</strong></li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Live Disruption Alert -->
+    <div id="disruption-banner" class="alert-banner alert-warn" hidden></div>
+
+    <!-- Commit Confirmation Banner -->
+    <div id="commit-banner" class="alert-banner alert-success" hidden></div>
+
+    <!-- 3-Option Executive Financial Comparison Table -->
+    <section class="card">
+      <div class="card-header">
+        <h2>Executive Commit-to-Promise Options (Concurrent What-If Delta)</h2>
+        <button id="btn-commit-plan" class="btn btn-commit" type="button" disabled>
+          Approve &amp; Commit Recommended Plan
+        </button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Option</th>
+              <th>Delivery Schedule</th>
+              <th>Extra Cost</th>
+              <th>Projected Margin &amp; Delta</th>
+              <th>Policy Check</th>
+              <th>S&amp;OP Rationale</th>
+            </tr>
+          </thead>
+          <tbody id="options-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Privacy Outbound Audit Panel + Connected Peer Topology -->
+    <section class="grid-2">
+      <article class="card">
+        <div class="card-header">
+          <h2>Outbound Privacy &amp; Redaction Audit</h2>
+          <span class="tag">Zero-Leak Proof</span>
+        </div>
+        <ul id="privacy-audit-list" class="audit-list"></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <h2>Connected Open Agentic Web Peers (3 External Sites)</h2>
+          <span class="tag">Closed Allowlist</span>
+        </div>
+        <ul class="peer-list">
+          <li>
+            <div>
+              <strong>Apex Precision Plant</strong> (<code>apex_factory_ops</code>)
+              <div class="subtext">Line utilization (86%), 750u free capacity, overtime &amp; split-batch schedules</div>
+            </div>
+            <span class="pill pill-pass">Allowed Peer</span>
+          </li>
+          <li>
+            <div>
+              <strong>Meridian Materials Supply</strong> (<code>meridian_materials</code>)
+              <div class="subtext">800 sets on hand, +2d port delay alert, qualified alternate alloy MAT-AL6061-ALT</div>
+            </div>
+            <span class="pill pill-pass">Allowed Peer</span>
+          </li>
+          <li>
+            <div>
+              <strong>SwiftRoute Freight &amp; Customs</strong> (<code>swiftroute_logistics</code>)
+              <div class="subtext">Air/hybrid cutoffs, EU HS 8537.10 customs hold &amp; Green Lane pre-clearance</div>
+            </div>
+            <span class="pill pill-pass">Allowed Peer</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Official Cognizant BYOK Runtime Mount -->
+    <section class="card assistant-section">
+      <div class="card-header">
+        <h2>Open AI Agent Interface (Official Cognizant Runtime &middot; BYOK)</h2>
+        <span class="tag">MVP Profile 0.3</span>
+      </div>
+      <p id="assistant-status" class="assistant-status">Loading official Open Agentic Web runtime&hellip;</p>
+      <div id="agent-app"></div>
+    </section>
+  </main>
+
+  <!-- Cross-Site Consent Modal (Zero-Key Walkthrough) -->
+  <div id="consent-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="consent-title">
+      <h3 id="consent-title">Cross-Site Agent Consent Check (3 External Peers)</h3>
+      <p>Your S&amp;OP Hub wants to query three allowlisted external partner agents:</p>
+      <ul class="modal-list">
+        <li><strong>Apex Precision Plant</strong> &mdash; Query capacity for <code>1,250 &times; IND-CTRL-900</code> by <code>2026-12-18</code></li>
+        <li><strong>Meridian Materials Supply</strong> &mdash; Query stock &amp; alternate alloys for <code>1,250 &times; IND-CTRL-900</code></li>
+        <li><strong>SwiftRoute Freight &amp; Customs</strong> &mdash; Query air/hybrid cutoffs &amp; EU HS <code>8537.10</code> customs risk</li>
+      </ul>
+      <p class="modal-privacy"><strong>Privacy Guarantee:</strong> Unit cost ($62.00), your local margin floor, and client name (Nordic MedTech GmbH) stay strictly local in browser memory.</p>
+      <div class="modal-actions">
+        <button id="btn-consent-cancel" class="btn btn-secondary" type="button">Cancel</button>
+        <button id="btn-consent-approve" class="btn btn-primary" type="button">Allow Sanitized Peer Queries</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Human Approval Modal for Irreversible Commit -->
+  <div id="commit-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="commit-title">
+      <h3 id="commit-title">Human Sign-Off Required (Irreversible Action)</h3>
+      <p id="commit-modal-summary"></p>
+      <div class="modal-actions">
+        <button id="btn-commit-cancel" class="btn btn-secondary" type="button">Cancel</button>
+        <button id="btn-commit-confirm" class="btn btn-commit" type="button">Confirm &amp; Lock Commitment</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./site.js"></script>
+</body>
+</html>

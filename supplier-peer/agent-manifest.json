@@ -1,0 +1,78 @@
+{
+  "brand": "Meridian Materials Supply Assistant",
+  "networks": [
+    {
+      "name": "meridian_materials",
+      "front_man": "supplier_materials_agent",
+      "hocon": "./meridian_materials.network.json",
+      "description": "Check raw material stock, lead times, delay impact, and qualified alternate materials.",
+      "tags": [
+        "agentified-website",
+        "supply-chain",
+        "materials"
+      ],
+      "sample_queries": [
+        "What raw materials are in stock for IND-CTRL-900?",
+        "Can you supply 1,250 sets of IND-CTRL-900 materials on schedule?",
+        "What happens if there is a 2-day port delay, and is an alternate alloy available?",
+        "Can you sign a binding purchase contract or inspect our buyer's internal margin?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Read-only raw material supplier peer exposing public stock and lead-time checks."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "meridian_materials",
+    "front_man": "supplier_materials_agent",
+    "available": false,
+    "reason": "Static Open Agentic Web bundle."
+  },
+  "theme": {
+    "primary": "#0f5132"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "meridian_materials",
+        "front_man": "supplier_materials_agent",
+        "aliases": [
+          "meridian_materials",
+          "supplier_materials_agent"
+        ],
+        "url": "meridian_materials"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_supplier_state",
+      "check_material_availability"
+    ]
+  }
+}

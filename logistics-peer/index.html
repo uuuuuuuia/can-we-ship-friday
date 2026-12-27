@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwiftRoute Freight &amp; Customs — Open Agentic Web Peer</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./runtime/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="inner">
+      <div class="eyebrow">External Carrier &amp; Customs Peer &middot; Open Agentic Web MVP Profile 0.3</div>
+      <h1>SwiftRoute Freight &amp; Customs</h1>
+      <p class="subtitle">Cross-border freight cutoff schedules, air/hybrid expedite quotes, and EU HS <code>8537.10</code> customs pre-clearance risk advisories.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Active Export Lanes (PVG / Suzhou Bonded &rarr; EU Central Hub)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Freight Mode</th>
+            <th>Booking Cutoff</th>
+            <th>Transit</th>
+            <th>Expedite Surcharge</th>
+            <th>Slot Status</th>
+          </tr>
+        </thead>
+        <tbody id="lanes-tbody"></tbody>
+      </table>
+    </section>
+
+    <section class="card compliance-card">
+      <h2>Cross-Border Trade &amp; Customs Compliance (Federated Green Lane)</h2>
+      <p>HS Code <code>8537.10</code> (Industrial Motion Controllers &middot; CE/RoHS Verified). Standard electronic clearance takes 4 hours. Under an EU destination inspection alert, SwiftRoute Green Lane pre-clearance (<code>+$1,500</code> brokerage expedite) protects Batch 1 Friday arrival without exposing buyer customer names or profit margins.</p>
+    </section>
+
+    <section class="card">
+      <h2>Live Carrier Agent (Official Cognizant Runtime &middot; BYOK)</h2>
+      <p id="assistant-status" class="status">Loading official Open Agentic Web runtime&hellip;</p>
+      <div id="agent-app"></div>
+    </section>
+  </main>
+
+  <script type="module" src="./site.js"></script>
+</body>
+</html>

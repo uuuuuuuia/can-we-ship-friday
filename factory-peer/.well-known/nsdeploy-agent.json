@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "apex_factory_ops",
+  "front_man": "factory_capacity_agent",
+  "available": false,
+  "reason": "Static Open Agentic Web bundle."
+}

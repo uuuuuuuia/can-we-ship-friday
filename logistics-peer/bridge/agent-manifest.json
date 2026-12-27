@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "swiftroute_logistics"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

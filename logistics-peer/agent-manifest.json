@@ -1,0 +1,78 @@
+{
+  "brand": "SwiftRoute Freight & Customs Assistant",
+  "networks": [
+    {
+      "name": "swiftroute_logistics",
+      "front_man": "logistics_customs_agent",
+      "hocon": "./swiftroute_logistics.network.json",
+      "description": "Check freight cutoff times, air/hybrid expedite surcharges, and cross-border EU customs risk alerts.",
+      "tags": [
+        "agentified-website",
+        "logistics",
+        "cross-border-customs"
+      ],
+      "sample_queries": [
+        "What are your freight modes and cutoff times for EU shipments this week?",
+        "Quote air express vs split-batch hybrid shipping for 1,250 units of IND-CTRL-900.",
+        "What happens if EU customs triggers an inspection hold on HS 8537.10?",
+        "Can you sign a binding freight contract or see our internal profit margins?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Read-only logistics & customs compliance peer; exposes freight quotes and customs risk advisories via action bridge."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "swiftroute_logistics",
+    "front_man": "logistics_customs_agent",
+    "available": false,
+    "reason": "Static Open Agentic Web bundle."
+  },
+  "theme": {
+    "primary": "#0f766e"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "swiftroute_logistics",
+        "front_man": "logistics_customs_agent",
+        "aliases": [
+          "swiftroute_logistics",
+          "logistics_customs_agent"
+        ],
+        "url": "swiftroute_logistics"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_logistics_state",
+      "check_freight_and_customs"
+    ]
+  }
+}

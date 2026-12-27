@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "meridian_materials",
+      "front_man": "supplier_materials_agent",
+      "aliases": [
+        "meridian_materials",
+        "supplier_materials_agent"
+      ],
+      "url": "meridian_materials"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
