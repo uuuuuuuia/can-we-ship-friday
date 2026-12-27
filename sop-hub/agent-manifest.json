@@ -27,9 +27,9 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "https://apex-factory.example",
-    "https://meridian-materials.example",
-    "https://swiftroute-logistics.example"
+    "https://can-we-ship-friday-factory.pages.dev",
+    "https://can-we-ship-friday-supplier.pages.dev",
+    "https://can-we-ship-friday-logistics.pages.dev"
   ],
   "peer_policy": {
     "mode": "closed",

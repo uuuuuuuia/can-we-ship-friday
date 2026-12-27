@@ -21,9 +21,9 @@
     },
 
     "link_labels": {
-        "https://apex-factory.example/apex_factory_ops": "Apex Precision Plant",
-        "https://meridian-materials.example/meridian_materials": "Meridian Materials Supply",
-        "https://swiftroute-logistics.example/swiftroute_logistics": "SwiftRoute Freight & Customs"
+        "https://can-we-ship-friday-factory.pages.dev/apex_factory_ops": "Apex Precision Plant",
+        "https://can-we-ship-friday-supplier.pages.dev/meridian_materials": "Meridian Materials Supply",
+        "https://can-we-ship-friday-logistics.pages.dev/swiftroute_logistics": "SwiftRoute Freight & Customs"
     },
 
     "commondefs": {
@@ -87,9 +87,9 @@ How to work:
                 "website_evaluate_delivery_options",
                 "website_simulate_disruption",
                 "website_commit_delivery_plan",
-                "https://apex-factory.example/apex_factory_ops",
-                "https://meridian-materials.example/meridian_materials",
-                "https://swiftroute-logistics.example/swiftroute_logistics"
+                "https://can-we-ship-friday-factory.pages.dev/apex_factory_ops",
+                "https://can-we-ship-friday-supplier.pages.dev/meridian_materials",
+                "https://can-we-ship-friday-logistics.pages.dev/swiftroute_logistics"
             ]
         }
     ]

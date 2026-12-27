@@ -4,22 +4,22 @@
     {
       "id": "apex-precision-plant",
       "label": "Apex Precision Plant",
-      "url": "https://apex-factory.example/apex_factory_ops",
-      "origin": "https://apex-factory.example",
+      "url": "https://can-we-ship-friday-factory.pages.dev/apex_factory_ops",
+      "origin": "https://can-we-ship-friday-factory.pages.dev",
       "description": "Factory line utilization, free weekly capacity, overtime & split-batch schedules."
     },
     {
       "id": "meridian-materials-supply",
       "label": "Meridian Materials Supply",
-      "url": "https://meridian-materials.example/meridian_materials",
-      "origin": "https://meridian-materials.example",
+      "url": "https://can-we-ship-friday-supplier.pages.dev/meridian_materials",
+      "origin": "https://can-we-ship-friday-supplier.pages.dev",
       "description": "Raw material inventory, +2-day port delay alerts, and qualified alternate alloys."
     },
     {
       "id": "swiftroute-freight-customs",
       "label": "SwiftRoute Freight & Customs",
-      "url": "https://swiftroute-logistics.example/swiftroute_logistics",
-      "origin": "https://swiftroute-logistics.example",
+      "url": "https://can-we-ship-friday-logistics.pages.dev/swiftroute_logistics",
+      "origin": "https://can-we-ship-friday-logistics.pages.dev",
       "description": "Air/hybrid freight cutoffs, expedite surcharges, and EU HS 8537.10 customs pre-clearance risk."
     }
   ]
